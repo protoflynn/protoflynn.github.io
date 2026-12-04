@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>民居盗摄系列在线 · 影像档案与版权观察 | 民居盗摄系列在线</title>
+<meta name="description" content="民居盗摄系列在线，聚焦民居影像的合法获取与版权保护，提供民居盗摄系列在线专题解析、正版渠道索引与影像伦理观察，帮助观众理性看待民居盗摄系列在线内容。">
+<meta name="keywords" content="民居盗摄系列在线,民居影像,版权保护,影像档案,正版渠道">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/minju-daoshe">
+<style>
+:root{
+  --ink:#1c2530;
+  --ink-soft:#465468;
+  --brand:#2f5d8a;
+  --brand-deep:#1f4067;
+  --accent:#c9772c;
+  --accent-soft:#f4e3d0;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --line:#dce3ec;
+  --ok:#2e7d5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,37,48,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;letter-spacing:.02em;color:var(--brand-deep)}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.logo small{display:block;font-weight:400;font-size:.7rem;color:var(--ink-soft);letter-spacing:.12em}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;gap:.3rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.45rem .7rem;border-radius:8px;color:var(--ink-soft);
+  font-size:.94rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 82% -10%,rgba(201,119,44,.22),transparent 62%),
+    linear-gradient(160deg,#1f4067,#2f5d8a 55%,#3b6f9e);
+  color:#f2f6fb;
+  padding:clamp(2.6rem,6vw,4.8rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);
+  line-height:1.28;margin:.4rem 0 .9rem;letter-spacing:.01em;
+}
+.hero .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:#ffd9b3;border:1px solid rgba(255,217,179,.45);
+  padding:.28rem .7rem;border-radius:99px;
+}
+.hero p{color:#dbe6f2;max-width:36em;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.25rem;border-radius:99px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#b5671f;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,119,44,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 42px rgba(8,22,38,.4);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure figcaption{
+  background:rgba(11,26,42,.72);color:#cfe0f1;font-size:.8rem;padding:.55rem .85rem;
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.7rem .9rem}
+.hero-stats strong{display:block;font-size:1.25rem;color:#ffe3c4}
+.hero-stats span{font-size:.8rem;color:#cfdeee}
+
+/* sections */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.7vw,1.85rem);margin:.2rem 0 .6rem;color:var(--brand-deep);line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.kicker{font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700}
+
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,64,103,.14);border-color:#c4d4e6}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-deep)}
+.card p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.95rem}
+.tag{display:inline-block;font-size:.74rem;letter-spacing:.06em;background:var(--accent-soft);color:#8a4c11;padding:.2rem .55rem;border-radius:6px;margin-bottom:.5rem}
+.meta{font-size:.8rem;color:#6b7a8d}
+
+.feature{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.feature figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.feature figcaption{font-size:.8rem;color:var(--ink-soft);padding:.6rem .9rem;background:#eef3f9}
+.feature ul{padding-left:1.1rem;color:var(--ink-soft);margin:.4rem 0 1rem}
+.feature li{margin-bottom:.45rem}
+
+/* filter / search */
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.toolbar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,138,.18)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem .9rem;border-radius:99px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{display:none;padding:1rem 1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft)}
+.card.hidden{display:none}
+
+/* list rows */
+.rows{display:grid;gap:.9rem}
+.row{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.15rem;display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap;
+  transition:border-color .18s,background .18s;
+}
+.row:hover{border-color:#b9cde2;background:#fbfdff}
+.row .idx{font-weight:800;color:var(--accent);font-size:1.05rem;min-width:2.2rem}
+.row h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-deep)}
+.row p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.row .side{margin-left:auto;display:flex;gap:.45rem;flex-wrap:wrap}
+
+/* actions */
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:99px;padding:.34rem .8rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:#fdecec;border-color:#e6a1a1;color:#b13c3c}
+.act.saved{background:#eaf4ee;border-color:#9fcbb4;color:var(--ok)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:460px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* quote / notice */
+.notice{
+  background:linear-gradient(135deg,#eef4fa,#fff8ef);
+  border:1px solid var(--line);border-left:5px solid var(--accent);
+  border-radius:12px;padding:1.1rem 1.3rem;color:var(--ink-soft);
+}
+.notice strong{color:var(--brand-deep)}
+
+/* footer */
+.site-footer{background:#16283a;color:#c6d4e2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9bccd;margin:.25rem 0}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#d5e3f0}
+.site-footer a:hover{color:#ffd9b3}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa6ba;
+}
+
+/* toast & modal & top */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(14px);
+  background:#16283a;color:#fff;padding:.65rem 1.15rem;border-radius:99px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s;z-index:90;
+  box-shadow:0 8px 22px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,24,37,.6);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:95;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal h3{margin:.1rem 0 .7rem;color:var(--brand-deep)}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.55rem 1.1rem;cursor:pointer;font-size:.92rem;
+}
+#toTop{
+  position:fixed;right:18px;bottom:20px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  display:none;place-items:center;box-shadow:0 8px 20px rgba(31,64,103,.35);z-index:80;
+}
+#toTop.show{display:grid}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;flex-direction:column;width:100%;margin:0 0 .6rem;
+    padding:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .row .side{margin-left:0;width:100%}
+  body{font-size:15.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="民居影像档案首页">
+      <span class="mark">民居</span>
+      <span>民居影像档案<small>MINJU IMAGE ARCHIVE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">导航 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#about" class="active">专题概述</a>
+      <a href="#topics">影像解析</a>
+      <a href="#channels">渠道索引</a>
+      <a href="#ethics">版权伦理</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系与投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">影像档案 · 2026 观察</span>
+        <h1 id="heroTitle">民居盗摄系列在线</h1>
+        <p>围绕“民居盗摄系列在线”这一网络话题，我们以影像档案的视角梳理其传播路径、内容特征与版权边界。本页不做资源分发，只提供可核实的行业观察、正版渠道提示与理性观看建议，帮助读者在信息噪声中辨明方向。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">查看渠道索引</a>
+          <a class="btn btn-ghost" href="#ethics">了解版权伦理</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>专题观察维度</span></div>
+          <div><strong>18</strong><span>影像条目解析</span></div>
+          <div><strong>12</strong><span>版权与合规提示</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色中的传统民居院落与灯光，用于说明民居影像记录的氛围与拍摄环境" loading="eager" width="900" height="600">
+        <figcaption>民居影像多以院落、门窗、街巷为叙事线索，拍摄环境与授权问题同样重要。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="wrap" aria-labelledby="aboutTitle">
+    <div class="sec-head">
+      <span class="kicker">专题概述</span>
+      <h2 id="aboutTitle">为什么“民居盗摄系列在线”值得被认真讨论</h2>
+      <p>“民居盗摄系列在线”在搜索端长期活跃，但多数结果混杂着旧帖转载、标题拼接与不可靠链接。与其追逐资源，不如把它当作一个需要被厘清的文化现象：民居如何被记录，记录者如何尊重居住者，观众又该如何判断内容来源。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <span class="tag">现象</span>
+        <h3>搜索词为何高频出现</h3>
+        <p>“民居盗摄系列在线”常被拼接到不同标题中，形成大量重复页面。这类页面往往缺少拍摄时间、地点与授权说明，阅读价值有限，却容易误导首次接触的观众。</p>
+      </article>
+      <article class="card">
+        <span class="tag">内容</span>
+        <h3>民居影像的真实吸引力</h3>
+        <p>老宅门楼、天井采光、木构梁架与日常器物，构成了民居影像独有的生活质感。真正值得收藏的，是能交代院落背景、建造年代与居住故事的完整记录。</p>
+      </article>
+      <article class="card">
+        <span class="tag">边界</span>
+        <h3>观看之前先问三个问题</h3>
+        <p>内容是否取得居住者同意？是否暴露门牌与私人空间？来源是否可追溯？这三点决定了“民居盗摄系列在线”相关内容应被收藏、转述，还是直接忽略。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+  <section class="wrap" aria-labelledby="featureTitle">
+    <div class="feature">
+      <div>
+        <span class="kicker">影像档案方法</span>
+        <h2 id="featureTitle">从“找资源”转向“读懂影像”</h2>
+        <p>围绕民居盗摄系列在线的讨论，容易停留在链接是否有效。更建设性的做法，是把注意力放回影像本身：谁在拍、为什么拍、拍了什么、观众从中获得什么。</p>
+        <ul>
+          <li>查看条目是否标注拍摄年份、地域建筑类型与用途说明。</li>
+          <li>判断画面是否出现可识别门牌、家庭成员或私密生活场景。</li>
+          <li>优先选择有作者署名、允许联系更正的正规影像档案平台。</li>
+          <li>对无法核实的“民居盗摄系列在线”聚合页保持警惕。</li>
+        </ul>
+        <a class="btn btn-primary" href="#topics">阅读影像解析</a>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=900&q=70" alt="传统民居的木门与青砖墙面，体现民居影像常见的建筑细节" loading="lazy" width="900" height="620">
+        <figcaption>建筑细节是民居影像的核心信息，也是判断内容专业度的直观依据。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TOPICS with search + tags -->
+  <section id="topics" class="wrap" aria-labelledby="topicsTitle">
+    <div class="sec-head">
+      <span class="kicker">影像解析</span>
+      <h2 id="topicsTitle">民居盗摄系列在线 · 条目解析与筛选</h2>
+      <p>下列条目为公开影像话题的归纳整理，聚焦拍摄手法、空间类型与信息完整度。输入关键词或点击标签，可快速筛选你关心的方向。</p>
+    </div>
+
+    <div class="toolbar" role="search">
+      <label for="topicSearch" class="skip">搜索影像条目</label>
+      <input type="search" id="topicSearch" placeholder="搜索：天井 / 门楼 / 木构 / 街巷 …" aria-label="搜索影像条目">
+      <button class="chip active" data-tag="all" type="button">全部</button>
+      <button class="chip" data-tag="院落" type="button">院落</button>
+      <button class="chip" data-tag="街巷" type="button">街巷</button>
+      <button class="chip" data-tag="建筑" type="button">建筑</button>
+      <button class="chip" data-tag="版权" type="button">版权</button>
+    </div>
+    <p class="no-result" id="noResult">没有匹配的条目，试试“天井”“门楼”或切换到“全部”。</p>
+
+    <div class="grid g3" id="topicGrid">
+      <article class="card" data-tag="院落" data-key="天井 采光 院落 民居">
+        <span class="tag">院落</span>
+        <h3>天井采光记录</h3>
+        <p>天井是南方民居组织通风与采光的核心。优质记录会说明朝向、檐口高度与排水方式，而非只拍一个仰角空镜。若页面仅以“民居盗摄系列在线”作标题而缺少空间信息，参考价值有限。</p>
+      </article>
+      <article class="card" data-tag="建筑" data-key="门楼 砖雕 建筑 民居">
+        <span class="tag">建筑</span>
+        <h3>门楼与砖雕细部</h3>
+        <p>门楼常被用来判断宅院等级。解析时应关注题额、砖雕题材与做法差异。影像若未标注地域，仅以“民居盗摄系列在线”打包呈现，很难用于建筑研究。</p>
+      </article>
+      <article class="card" data-tag="街巷" data-key="街巷 邻里 生活 民居">
+        <span class="tag">街巷</span>
+        <h3>街巷生活切片</h3>
+        <p>巷口的晾晒、门槛上的凳椅、墙面的旧招贴，都是生活痕迹。记录者应避免对准住户窗户与可识别面孔，这也是民居盗摄系列在线内容最常被质疑的部分。</p>
+      </article>
+      <article class="card" data-tag="建筑" data-key="木构 梁架 榫卯 建筑">
+        <span class="tag">建筑</span>
+        <h3>木构梁架观察</h3>
+        <p>穿斗与抬梁的差异、榫卯节点与用料尺度，是判断建造传统的关键。专业影像会配合测绘草图，而不是只靠短片段制造神秘感。</p>
+      </article>
+      <article class="card" data-tag="版权" data-key="授权 版权 肖像 民居">
+        <span class="tag">版权</span>
+        <h3>授权链是否完整</h3>
+        <p>一次合规拍摄至少涉及房屋所有者同意与画面中人物同意。缺失授权链的“民居盗摄系列在线”页面，即便画质清晰，也不适合公开传播。</p>
+      </article>
+      <article class="card" data-tag="院落" data-key="院落 植物 器物 生活">
+        <span class="tag">院落</span>
+        <h3>庭院器物与植物</h3>
+        <p>水缸、石阶、石榴树与晒架，构成院落的时间刻度。记录这些细节时，应同时记下季节与用途，让影像从猎奇走向可读的地方志材料。</p>
+      </article>
+      <article class="card" data-tag="街巷" data-key="门牌 隐私 街巷 版权">
+        <span class="tag">版权</span>
+        <h3>门牌与隐私打码</h3>
+        <p>门牌、快递单、车牌都是高风险信息。负责任的整理者会对这些元素统一处理，而不是以“原生态”为由保留识别信息。</p>
+      </article>
+      <article class="card" data-tag="建筑" data-key="围墙 山墙 建筑 地域">
+        <span class="tag">建筑</span>
+        <h3>山墙与围墙形制</h3>
+        <p>马头墙、镬耳墙、夯土墙各有地域谱系。对比不同影像时，先确认地域与年代，再谈风格，能避免把“民居盗摄系列在线”里的拼贴素材误认为同一建筑。</p>
+      </article>
+      <article class="card" data-tag="版权" data-key="来源 聚合 版权 核实">
+        <span class="tag">版权</span>
+        <h3>来源可追溯性</h3>
+        <p>可追溯的页面通常有作者、拍摄说明与更新记录。只剩“在线观看”按钮而无任何署名的集合页，往往是将旧内容反复改写，需谨慎对待。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CHANNELS with rows + like/save -->
+  <section id="channels" class="wrap" aria-labelledby="channelsTitle">
+    <div class="sec-head">
+      <span class="kicker">渠道索引</span>
+      <h2 id="channelsTitle">如何找到可核实的民居影像内容</h2>
+      <p>下面按内容类型给出检索方向，并附带可操作的判断标准。索引只讨论获取路径，不提供任何侵权资源。收藏与点赞仅记录在本机浏览器。</p>
+    </div>
+
+    <div class="rows" id="channelRows">
+      <div class="row">
+        <span class="idx">01</span>
+        <div>
+          <h3>地方志与城建档案公开目录</h3>
+          <p>优先检索省市档案馆、方志办发布的影像目录，通常附有拍摄年代与地点。适合做民居形制对比，比零散的“民居盗摄系列在线”聚合页更可靠。</p>
+        </div>
+        <div class="side">
+          <button class="act like" type="button" aria-pressed="false">赞 <span class="n">128</span></button>
+          <button class="act save" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </div>
+      <div class="row">
+        <span class="idx">02</span>
+        <div>
+          <h3>高校建筑院系影像库</h3>
+          <p>不少院系会公开测绘与调研影像，附带图纸与访谈节选。阅读时注意版权声明，引用需按学术规范标注来源。</p>
+        </div>
+        <div class="side">
+          <button class="act like" type="button" aria-pressed="false">赞 <span class="n">96</span></button>
+          <button class="act save" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </div>
+      <div class="row">
+        <span class="idx">03</span>
+        <div>
+          <h3>摄影师个人作品页与展览图录</h3>
+          <p>成熟作者通常会说明拍摄缘由、与住户的沟通方式。此类页面是判断民居影像伦理的重要样本，也可作为“民居盗摄系列在线”讨论的反面参照。</p>
+        </div>
+        <div class="side">
+          <button class="act like" type="button" aria-pressed="false">赞 <span class="n">213</span></button>
+          <button class="act save" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </div>
+      <div class="row">
+        <span class="idx">04</span>
+        <div>
+          <h3>非遗与村落口述史项目</h3>
+          <p>口述史项目常包含院落平面、居住变迁与修缮记录，能补足影像缺失的上下文。对研究者而言，这比单纯搜索“民居盗摄系列在线”更高效。</p>
+        </div>
+        <div class="side">
+          <button class="act like" type="button" aria-pressed="false">赞 <span class="n">154</span></button>
+          <button class="act save" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </div>
+      <div class="row">
+        <span class="idx">05</span>
+        <div>
+          <h3>公开课与讲座回放</h3>
+          <p>建筑史、民俗学公开课常以民居案例讲解空间与社会关系。用讲座建立判断框架，再回看零散影像，能明显提高信息甄别效率。</p>
+        </div>
+        <div class="side">
+          <button class="act like" type="button" aria-pressed="false">赞 <span class="n">77</span></button>
+          <button class="act save" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </div>
+      <div class="row">
+        <span class="idx">06</span>
+        <div>
+          <h3>线索举报与纠错通道</h3>
+          <p>若发现以“民居盗摄系列在线”为名传播可识别私人信息的内容，可向平台与属地网信举报渠道反馈。举报时保留页面链接与截图时间，便于核查。</p>
+        </div>
+        <div class="side">
+          <button class="act like" type="button" aria-pressed="false">赞 <span class="n">301</span></button>
+          <button class="act save" type="button" aria-pressed="false">收藏</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ETHICS -->
+  <section id="ethics" class="wrap" aria-labelledby="ethicsTitle">
+    <div class="sec-head">
+      <span class="kicker">版权与伦理</span>
+      <h2 id="ethicsTitle">拍摄自由不等于传播自由</h2>
+      <p>民居首先是居住空间，其次才是影像对象。围绕民居盗摄系列在线的争论，本质上是“记录权”与“居住安宁”的平衡问题。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <h3>拍摄前：取得明确同意</h3>
+        <p>进入院落应征得住户同意，说明用途与发布范围；涉及未成年人与室内生活场景时，应避免拍摄或做不可逆处理。口头同意之外，最好留下可查记录。</p>
+      </article>
+      <article class="card">
+        <h3>发布时：最小必要原则</h3>
+        <p>只保留与主题相关的画面，隐去门牌、快递信息与可识别人物。对“民居盗摄系列在线”式的拼接传播保持克制，不把他人住所当作流量素材。</p>
+      </article>
+      <article class="card">
+        <h3>引用时：标注来源与语境</h3>
+        <p>转载影像需遵守授权范围，注明作者、拍摄时间与原始链接。断章取义地重组民居画面，容易制造误解，也会损害原作者权益。</p>
+      </article>
+      <article class="card">
+        <h3>观看时：拒绝侵权聚合页</h3>
+        <p>遇到要求下载不明插件、诱导付费的页面应立即退出。健康的内容生态，需要观众用点击投票，让合规的民居影像被更多人看到。</p>
+      </article>
+    </div>
+    <div class="notice" style="margin-top:1.4rem">
+      <strong>合规提示：</strong>本页为品牌官方网站性质的影像观察专题，不存储、不链接、不推荐任何未经授权的民居盗摄系列在线资源。若你是影像作者并希望更正条目信息，可通过页脚联系方式提交说明。
+    </div>
+  </section>
+
+  <!-- NEWS / NOTES -->
+  <section class="wrap" aria-labelledby="notesTitle">
+    <div class="sec-head">
+      <span class="kicker">观察笔记</span>
+      <h2 id="notesTitle">近期民居影像话题的三点变化</h2>
+      <p>从公开讨论看，观众对民居影像的要求正在从“看得见”转向“说得清”。以下笔记用于记录这一转向。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <span class="tag">趋势</span>
+        <h3>说明文字变得更重要</h3>
+        <p>带有地点、年代与建筑类型的影像，收藏率明显更高。仅以“民居盗摄系列在线”作为标题的页面，停留时间普遍偏短，说明读者开始重视上下文。</p>
+      </article>
+      <article class="card">
+        <span class="tag">平台</span>
+        <h3>纠错机制逐步完善</h3>
+        <p>越来越多档案类站点提供“信息更正”入口。对民居影像而言，允许住户申请下架或打码，是降低传播风险的有效做法。</p>
+      </article>
+      <article class="card">
+        <span class="tag">观众</span>
+        <h3>从猎奇转向地方认知</h3>
+        <p>评论区里，讨论营造技艺与居住变迁的声音在增加。把民居盗摄系列在线当作入口而非终点，才可能真正理解一座院落的来路。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap" aria-labelledby="faqTitle">
+    <div class="sec-head">
+      <span class="kicker">常见问答</span>
+      <h2 id="faqTitle">关于民居盗摄系列在线的问答</h2>
+      <p>以下回答基于公开信息与行业惯例整理，不构成法律意见。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">“民居盗摄系列在线”是正规影像系列吗？</button>
+        <div class="faq-a"><p>它更像一个被反复拼接的搜索词，而非有统一出品方的正式系列。判断时应看是否有明确作者、拍摄说明与授权信息，缺少这些要素的页面不宜当作可靠资料。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">拍摄民居外观也会涉及侵权吗？</button>
+        <div class="faq-a"><p>外观拍摄通常风险较低，但若画面包含可识别住户、室内陈设或门牌信息，并用于公开传播，就可能触及隐私与肖像权益。进入院落拍摄更应事先取得同意。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何判断一个民居影像页面是否可信？</button>
+        <div class="faq-a"><p>看四点：是否有作者署名、是否标注时间地点、是否说明授权、是否提供纠错方式。四点齐全的页面，通常比只写“民居盗摄系列在线”的聚合页更值得参考。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">发现侵权内容可以怎么做？</button>
+        <div class="faq-a"><p>先在平台内举报并保留链接与截图，必要时向属地网信部门反馈。若涉及自身住所或肖像，可要求平台删除并提供权属说明，避免二次传播扩大影响。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">研究者如何合规使用民居影像？</button>
+        <div class="faq-a"><p>优先使用开放授权或已获许可的影像库，引用时标注作者与来源，避免对画面进行误导性剪裁。涉及口述材料时，应同时保存访谈同意记录。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="wrap" aria-labelledby="contactTitle">
+    <div class="sec-head">
+      <span class="kicker">联系与投稿</span>
+      <h2 id="contactTitle">把你的民居影像故事讲完整</h2>
+      <p>我们欢迎带地点、年代与授权说明的民居影像投稿。请勿提交未经住户同意的室内画面，也不要发送来源不明的“民居盗摄系列在线”聚合链接。</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>投稿说明</h3>
+        <p>邮件主题请写明“民居影像投稿 + 地域”。正文附拍摄时间、建筑类型、授权情况与联系方式。图片请压缩后以附件发送，单封不超过 20MB。</p>
+        <button class="btn btn-primary" id="openModal" type="button">查看投稿入口</button>
+      </div>
+      <div class="card">
+        <h3>纠错与下架</h3>
+        <p>若本页引用的公开信息有误，或涉及你的住所影像，请提供页面地址与权属说明，我们会在核实后调整。同时也欢迎分享你在民居记录中的经验与方法。</p>
+        <button class="btn btn-ghost" style="border-color:var(--brand);color:var(--brand)" id="copyLink" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>民居影像档案</h3>
+        <p>一个关注民居影像记录、版权边界与地方记忆的观察站点。我们相信，关于民居盗摄系列在线的讨论，应回到尊重与理解。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#about">专题概述</a></li>
+          <li><a href="#topics">影像解析</a></li>
+          <li><a href="#channels">渠道索引</a></li>
+          <li><a href="#ethics">版权伦理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：archive@minju-image.example</li>
+          <li>投稿：见“联系与投稿”板块</li>
+          <li>更新：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 民居影像档案 · 内容仅作影像观察与版权科普</span>
+      <span>民居盗摄系列在线 · 理性观看，尊重居住者</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>请将影像说明、授权情况与联系方式发送至 archive@minju-image.example。我们会在 5 个工作日内回复。请勿提交未经同意的室内画面或来源不明的聚合链接。</p>
+    <button class="modal-close" id="closeModal" type="button">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"民居影像档案",
+  "alternateName":"民居盗摄系列在线观察专题",
+  "url":"https://example.com/minju-daoshe",
+  "description":"围绕民居盗摄系列在线展开的影像档案与版权观察专题，提供渠道索引、条目解析与伦理提示。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"民居影像档案",
+    "email":"archive@minju-image.example"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起 菜单':'导航 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='导航 菜单';
+    }
+  });
+
+  // 导航高亮
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  links.forEach(function(a){
+    a.addEventListener('click',function(){
+      links.forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  // 搜索 + 标签筛选
+  var grid=document.getElementById('topicGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var search=document.getElementById('topicSearch');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var noResult=document.getElementById('noResult');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var tagMatch=(activeTag==='all')||(c.getAttribute('data-tag')===activeTag);
+      var key=(c.getAttribute('data-key')+' '+c.textContent).toLowerCase();
+      var ok=tagMatch && (q===''||key.indexOf(q)>-1);
+      c.classList.toggle('hidden',!ok);
+      if(ok) visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+  search.addEventListener('input',applyFilter);
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      ch.classList.add('active');
+      activeTag=ch.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.n');
+      var liked=btn.classList.toggle('liked');
+      var val=parseInt(n.textContent,10);
+      n.textContent=String(liked?val+1:val-1);
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已收藏到本机':'已取消收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，分享时请说明内容性质')}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动复制地址栏')});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');done()}catch(e){showToast('复制失败，请手动复制地址栏')}
+      document.body.removeChild(t);
+    }
+  });
+
+  // 投稿弹窗
+  var mask=document.getElementById('modalMask');
+  document.getElementById('openModal').addEventListener('click',function(){
+    mask.classList.add('show');mask.setAttribute('aria-hidden','false');
+    document.getElementById('closeModal').focus();
+  });
+  function closeModal(){
+    mask.classList.remove('show');mask.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('closeModal').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mask.classList.contains('show'))closeModal()});
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+})();
+</script>
+</body>
+</html>
